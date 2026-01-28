@@ -1,4 +1,7 @@
 ## Hi there 👋
+My name is Mohamed Khaled. I'm a udergrade in Ain-shams universty in the faclty of computer science. 
+I'm currently learing how to be effecent with my time and to be able to understand things faster,
+Also I'm working on improving my hard skills in web development.
 
 <!--
 **mohamedk-nageb/mohamedk-nageb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
